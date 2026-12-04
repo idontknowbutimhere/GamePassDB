@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T05:50:59.629Z",
+  "updatedAt": "2026-12-04T12:02:22.981Z",
   "source": "Microsoft Xbox Game Pass catalog APIs + official ID@Xbox collection",
   "market": "CA",
   "language": "en-ca",
@@ -38,7 +38,7 @@
         "Family & kids"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -186,24 +186,6 @@
       "status": "active"
     },
     {
-      "id": "9MX7DMHK13SC",
-      "title": "Aliens: Dark Descent",
-      "cover": "//store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MX7DMHK13SC",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Strategy"
-      ],
-      "indie": false,
-      "leavingSoon": false,
-      "status": "active"
-    },
-    {
       "id": "9NG07QJNK38J",
       "title": "Among Us",
       "cover": "//store-images.s-microsoft.com/image/apps.30063.13589262686196899.16e3418a-cbf2-4748-9724-1c9dc9b7a0b9.672da915-9117-4230-960d-4f59f3d7beb5",
@@ -291,6 +273,25 @@
       "status": "active"
     },
     {
+      "id": "9NDF1F263RZ4",
+      "title": "ARC Raiders",
+      "cover": "//store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NDF1F263RZ4",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9P33VJGVPHVP",
       "title": "ARK: Survival Ascended",
       "cover": "//store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
@@ -315,6 +316,21 @@
       "title": "ARK: Ultimate Survivor Edition",
       "cover": "//store-images.s-microsoft.com/image/apps.52261.14036931078975578.35527dd4-bd1c-43d9-90ff-3a801a47df6a.d5645ab8-82fd-46e0-b961-9fc179d12fe4",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N5JRWWGMS1R",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9NFZHXPSB473",
+      "title": "Arkheron (Game Preview)",
+      "cover": "//store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NFZHXPSB473",
       "tiers": [],
       "platforms": [
         "PC",
@@ -710,26 +726,6 @@
       ],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9NKFS43DLFFL",
-      "title": "Banishers: Ghosts of New Eden",
-      "cover": "//store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKFS43DLFFL",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Role playing",
-        "Other"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -1144,7 +1140,7 @@
     {
       "id": "9NQVHHW88XW9",
       "title": "Bluey's Happy Snaps",
-      "cover": "//store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
+      "cover": "//store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NQVHHW88XW9",
       "tiers": [],
       "platforms": [
@@ -1564,7 +1560,7 @@
         "Shooter"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -2463,26 +2459,6 @@
       "status": "active"
     },
     {
-      "id": "9NFQ1XMXDLN6",
-      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-      "cover": "//store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NFQ1XMXDLN6",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Family & kids",
-        "Action & adventure",
-        "Platformer"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9MSVVM5NS9L6",
       "title": "DREDGE",
       "cover": "//store-images.s-microsoft.com/image/apps.7521.13820556954312705.006dce88-d561-4c02-9195-4cc503fd0ad1.d81e1200-3429-43d4-8727-2c8429d6d5b9",
@@ -2524,7 +2500,7 @@
     {
       "id": "9PJ6FV3130QZ",
       "title": "Dune: Awakening",
-      "cover": "//store-images.s-microsoft.com/image/apps.58998.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.fcbce16e-22b4-4a1a-ae75-75fa207548b5",
+      "cover": "//store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9PJ6FV3130QZ",
       "tiers": [],
       "platforms": [
@@ -3050,7 +3026,7 @@
     {
       "id": "BS6WJ2L56B10",
       "title": "Fallout 76",
-      "cover": "//store-images.s-microsoft.com/image/apps.32675.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.8f726167-1f33-4d48-910a-2b00822b4ecc",
+      "cover": "//store-images.s-microsoft.com/image/apps.61680.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.0cf73e38-e9f5-443f-b114-6cf9e514e4fe",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BS6WJ2L56B10",
       "tiers": [],
       "platforms": [
@@ -3480,7 +3456,7 @@
         "Family & kids"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -3582,6 +3558,25 @@
       ],
       "genres": [
         "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9NL8MF491NRZ",
+      "title": "FreeStyle Football 2",
+      "cover": "//store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NL8MF491NRZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Sports",
+        "Action & adventure"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -3816,25 +3811,6 @@
       "genres": [],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "C20WW4W29FQ1",
-      "title": "Generation Zero®",
-      "cover": "//store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C20WW4W29FQ1",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Shooter"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -4251,6 +4227,24 @@
         "Cloud"
       ],
       "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9NMBDPRKK1XF",
+      "title": "Hela: of Mice & Magic",
+      "cover": "//store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NMBDPRKK1XF",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
       "indie": false,
       "leavingSoon": false,
       "status": "active"
@@ -4892,23 +4886,6 @@
       "status": "active"
     },
     {
-      "id": "9MXHL3TT792F",
-      "title": "KILL IT WITH FIRE! 2",
-      "cover": "//store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MXHL3TT792F",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox"
-      ],
-      "genres": [
-        "Action & adventure"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "BX8FPDDRCLWT",
       "title": "Killer Instinct Classic",
       "cover": "//store-images.s-microsoft.com/image/apps.59042.63528887622500676.fdc76197-5251-4a9e-9ec7-94e0c39fc502.4078a423-25ac-4e93-b8d7-5d87dd2f8178",
@@ -5164,7 +5141,7 @@
         "Action & adventure"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -5746,25 +5723,6 @@
       ],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9P88K6NQW12H",
-      "title": "Moving Out 2",
-      "cover": "//store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P88K6NQW12H",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Family & kids",
-        "Strategy"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -7527,7 +7485,7 @@
     {
       "id": "9NV8W1KJSQLL",
       "title": "SMITE 2 (Game Preview)",
-      "cover": "//store-images.s-microsoft.com/image/apps.62277.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.8d2666eb-bd71-4d2b-be65-e0c1ace35c98",
+      "cover": "//store-images.s-microsoft.com/image/apps.966.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.742424a3-a953-4fda-90de-5989f30a3518",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NV8W1KJSQLL",
       "tiers": [],
       "platforms": [
@@ -7722,24 +7680,6 @@
       ],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9MT19Q3CRMQZ",
-      "title": "Star Trucker",
-      "cover": "//store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MT19Q3CRMQZ",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox"
-      ],
-      "genres": [
-        "Simulation",
-        "Racing & flying"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -8149,7 +8089,7 @@
         "Action & adventure"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -8717,6 +8657,25 @@
       "status": "active"
     },
     {
+      "id": "9NR13RF1V2WV",
+      "title": "The Outlast Trials",
+      "cover": "//store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NR13RF1V2WV",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Other"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9N072VV7MFK7",
       "title": "The Planet Crafter",
       "cover": "//store-images.s-microsoft.com/image/apps.6037.13926241205782582.d41e8478-bfd5-4760-8d82-8f74d1584c38.1d690ce8-4d41-4e20-acc0-b66de6aa216e",
@@ -9171,27 +9130,6 @@
       ],
       "indie": true,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9NZG72SH3H4W",
-      "title": "Totally Reliable Delivery Service",
-      "cover": "//store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NZG72SH3H4W",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Other",
-        "Family & kids",
-        "Simulation"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -10148,7 +10086,7 @@
     {
       "id": "C57L9GR0HHB7",
       "title": "World of Tanks Modern Armor",
-      "cover": "//store-images.s-microsoft.com/image/apps.56441.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.e30bf06c-1657-4b9c-8c20-f83420c09d4e",
+      "cover": "//store-images.s-microsoft.com/image/apps.19735.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.9a8ceeb2-ca49-478e-9a71-7328f22933a5",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C57L9GR0HHB7",
       "tiers": [],
       "platforms": [
@@ -10166,7 +10104,7 @@
     {
       "id": "9N11JM7F5CXK",
       "title": "World of Tanks: HEAT",
-      "cover": "//store-images.s-microsoft.com/image/apps.28387.13914660851585642.a21c2c87-a21a-4263-9436-669b54cfa894.7bd00d59-6fb9-4b0a-b3d2-eed534f2e0c1",
+      "cover": "//store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N11JM7F5CXK",
       "tiers": [],
       "platforms": [
@@ -10280,7 +10218,7 @@
     {
       "id": "9N4X0WFZ2STM",
       "title": "Zenless Zone Zero",
-      "cover": "//store-images.s-microsoft.com/image/apps.62467.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.14b194b5-8632-4c40-bcf7-7082df3db95d",
+      "cover": "//store-images.s-microsoft.com/image/apps.23769.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.fb2839db-7448-4e09-9b0a-e71a2b055607",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N4X0WFZ2STM",
       "tiers": [],
       "platforms": [
@@ -11475,24 +11413,6 @@
       "status": "active"
     },
     {
-      "id": "9N1M64W9XZQ7",
-      "title": "Aliens: Dark Descent (Windows)",
-      "cover": "//store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N1M64W9XZQ7",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Strategy"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9MVSRJWZBG9G",
       "title": "An Elder Scrolls Legend: Battlespire",
       "cover": "//store-images.s-microsoft.com/image/apps.8856.13857302790153363.c220e79b-1a05-411e-880c-e0187d84cb85.ce25aafa-b27c-4ddb-9772-7d6be3335df0",
@@ -12360,6 +12280,26 @@
       "status": "active"
     },
     {
+      "id": "9NT0WK0QG9P2",
+      "title": "Dumpster Gang",
+      "cover": "//store-images.s-microsoft.com/image/apps.5621.14357479651072427.5ecc0a29-e6a6-459e-aa9a-0e850ffdaeee.0f7b54fb-8626-4ed3-8e7c-2dd9b1e8975e",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NT0WK0QG9P2",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Simulation",
+        "Action & adventure",
+        "Family & kids"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9N42CT1J5WGW",
       "title": "Fallout",
       "cover": "//store-images.s-microsoft.com/image/apps.52149.13991296281172164.911bd54e-5f10-4b33-9849-cdf702cd4309.a33797ec-0280-4915-83d8-7ec3ac454075",
@@ -12413,7 +12353,7 @@
     {
       "id": "9NKGNMNK3K3Z",
       "title": "Fallout 76 (PC)",
-      "cover": "//store-images.s-microsoft.com/image/apps.32675.13657086471689364.8f674de7-1bef-4801-8dbc-109dbe27b897.6ce291f2-7d07-44e5-96ff-13d996b0c30c",
+      "cover": "//store-images.s-microsoft.com/image/apps.61680.13657086471689364.e0360782-acf3-4e4e-a4a8-f64c1c2abcea.741b388f-965d-412c-8200-3733d5cf5f73",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKGNMNK3K3Z",
       "tiers": [],
       "platforms": [
@@ -13189,7 +13129,7 @@
         "Strategy"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -14565,9 +14505,28 @@
       "status": "active"
     },
     {
+      "id": "9MWBFDRGH1SW",
+      "title": "World of Tanks Blitz",
+      "cover": "//store-images.s-microsoft.com/image/apps.50769.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.b6b7fed1-8cc0-44be-9521-f8c163917684",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MWBFDRGH1SW",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Strategy",
+        "Shooter",
+        "Multi-player Online Battle Arena"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9NK9K07FDPJV",
       "title": "World of Warships",
-      "cover": "//store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
+      "cover": "//store-images.s-microsoft.com/image/apps.57774.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.6b684dc4-027f-4466-9134-d4fde6a945fb",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NK9K07FDPJV",
       "tiers": [],
       "platforms": [
@@ -14575,9 +14534,9 @@
         "Xbox"
       ],
       "genres": [
-        "Multi-player Online Battle Arena",
         "Shooter",
-        "Simulation"
+        "Simulation",
+        "Strategy"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -14618,6 +14577,176 @@
       "indie": false,
       "leavingSoon": false,
       "status": "active"
+    },
+    {
+      "id": "9MX7DMHK13SC",
+      "title": "Aliens: Dark Descent",
+      "cover": "//store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MX7DMHK13SC",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Strategy"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NKFS43DLFFL",
+      "title": "Banishers: Ghosts of New Eden",
+      "cover": "//store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKFS43DLFFL",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Role playing",
+        "Other"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NFQ1XMXDLN6",
+      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
+      "cover": "//store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NFQ1XMXDLN6",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Family & kids",
+        "Action & adventure",
+        "Platformer"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "C20WW4W29FQ1",
+      "title": "Generation Zero®",
+      "cover": "//store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C20WW4W29FQ1",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9MXHL3TT792F",
+      "title": "KILL IT WITH FIRE! 2",
+      "cover": "//store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MXHL3TT792F",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9P88K6NQW12H",
+      "title": "Moving Out 2",
+      "cover": "//store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P88K6NQW12H",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Family & kids",
+        "Strategy"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9MT19Q3CRMQZ",
+      "title": "Star Trucker",
+      "cover": "//store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MT19Q3CRMQZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Simulation",
+        "Racing & flying"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NZG72SH3H4W",
+      "title": "Totally Reliable Delivery Service",
+      "cover": "//store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NZG72SH3H4W",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Other",
+        "Family & kids",
+        "Simulation"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9N1M64W9XZQ7",
+      "title": "Aliens: Dark Descent (Windows)",
+      "cover": "//store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N1M64W9XZQ7",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Strategy"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
     },
     {
       "id": "9NPDN9R45JX4",
