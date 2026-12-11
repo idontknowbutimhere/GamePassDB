@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:02:22.981Z",
+  "updatedAt": "2026-12-11T12:48:08.591Z",
   "source": "Microsoft Xbox Game Pass catalog APIs + official ID@Xbox collection",
   "market": "CA",
   "language": "en-ca",
@@ -37,8 +37,26 @@
         "Simulation",
         "Family & kids"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": true,
+      "status": "active"
+    },
+    {
+      "id": "9NB9DVK9HXVF",
+      "title": "A Game About Digging A Hole™ Together",
+      "cover": "//store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NB9DVK9HXVF",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Simulation"
+      ],
+      "indie": false,
+      "leavingSoon": false,
       "status": "active"
     },
     {
@@ -205,7 +223,7 @@
     {
       "id": "9PK8PHLCQDF6",
       "title": "Aniimo",
-      "cover": "//store-images.s-microsoft.com/image/apps.24411.14271146495264987.389490b9-697a-4878-87fc-ab69dd3499a6.7f065786-fc9f-4285-a789-0813a431232e",
+      "cover": "//store-images.s-microsoft.com/image/apps.20974.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.850698e7-ed97-4da1-86a5-973a551c06c9",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9PK8PHLCQDF6",
       "tiers": [],
       "platforms": [
@@ -275,7 +293,7 @@
     {
       "id": "9NDF1F263RZ4",
       "title": "ARC Raiders",
-      "cover": "//store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "cover": "//store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NDF1F263RZ4",
       "tiers": [],
       "platforms": [
@@ -979,6 +997,60 @@
       "status": "active"
     },
     {
+      "id": "BP8T903FZL2X",
+      "title": "BioShock 2: Legacy Edition",
+      "cover": "//store-images.s-microsoft.com/image/apps.6142.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.e413d8b5-c95c-4c3a-9272-c59b61e788be",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BP8T903FZL2X",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "BTC8BR7V276X",
+      "title": "BioShock Infinite: Legacy Edition",
+      "cover": "//store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BTC8BR7V276X",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "BNCBCS5RJWH7",
+      "title": "BioShock: Legacy Edition",
+      "cover": "//store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BNCBCS5RJWH7",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9NTXGKBW2HSM",
       "title": "Black Jacket",
       "cover": "//store-images.s-microsoft.com/image/apps.58955.14405259644338008.f21b8d19-b15c-4c53-8317-578bc22237ab.bc677eca-50dd-4529-99bd-9e2ceaee798a",
@@ -1177,7 +1249,7 @@
     {
       "id": "C3B1V55CDL0C",
       "title": "Brawlhalla",
-      "cover": "//store-images.s-microsoft.com/image/apps.40855.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.3dd74b10-70e4-419f-a91f-4c72fb9dd2af",
+      "cover": "//store-images.s-microsoft.com/image/apps.44479.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.9bf68a73-e86c-4f88-88f7-412730dfa372",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C3B1V55CDL0C",
       "tiers": [],
       "platforms": [
@@ -1506,7 +1578,7 @@
         "Fighting",
         "Multi-player Online Battle Arena"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -3480,7 +3552,7 @@
     {
       "id": "BT5P2X999VH2",
       "title": "Fortnite",
-      "cover": "//store-images.s-microsoft.com/image/apps.52548.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.a0e057ff-c216-4206-a6b9-65bfc7d54fb0",
+      "cover": "//store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BT5P2X999VH2",
       "tiers": [],
       "platforms": [
@@ -3564,20 +3636,16 @@
       "status": "active"
     },
     {
-      "id": "9NL8MF491NRZ",
-      "title": "FreeStyle Football 2",
-      "cover": "//store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NL8MF491NRZ",
+      "id": "9N40V65R2R3R",
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "cover": "//store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N40V65R2R3R",
       "tiers": [],
       "platforms": [
         "PC",
-        "Xbox",
-        "Cloud"
+        "Xbox"
       ],
-      "genres": [
-        "Sports",
-        "Action & adventure"
-      ],
+      "genres": [],
       "indie": false,
       "leavingSoon": false,
       "status": "active"
@@ -4245,7 +4313,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": false,
       "status": "active"
     },
@@ -4453,7 +4521,7 @@
         "Action & adventure",
         "Platformer"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": false,
       "status": "active"
     },
@@ -7166,7 +7234,7 @@
     {
       "id": "9P402RWR63H4",
       "title": "RuneScape: Dragonwilds",
-      "cover": "//store-images.s-microsoft.com/image/apps.19279.14598963835318421.d3340a04-fc78-4b06-9abb-2849494504b3.db648883-647c-4b89-9427-69507858a55f",
+      "cover": "//store-images.s-microsoft.com/image/apps.63391.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.b482e0e3-958a-49ae-a7c5-8996111c329c",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P402RWR63H4",
       "tiers": [],
       "platforms": [
@@ -7230,6 +7298,25 @@
         "Xbox"
       ],
       "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9NJ383M4K6ZL",
+      "title": "Schedule I (Game Preview)",
+      "cover": "//store-images.s-microsoft.com/image/apps.64823.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.acb89106-dfb4-485e-844b-bf5c8ad4692f",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NJ383M4K6ZL",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Simulation"
+      ],
       "indie": false,
       "leavingSoon": false,
       "status": "active"
@@ -8164,7 +8251,7 @@
       "genres": [
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -8563,6 +8650,25 @@
       "status": "active"
     },
     {
+      "id": "9NH5JM5SM6Z9",
+      "title": "The Grinch 2: Saving Christmas",
+      "cover": "//store-images.s-microsoft.com/image/apps.22253.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.05cc4db7-12fc-4bf7-989e-af73ad330b91",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NH5JM5SM6Z9",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Platformer",
+        "Family & kids"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9P008L2LS87F",
       "title": "The Gunk",
       "cover": "//store-images.s-microsoft.com/image/apps.24811.14466083566107896.f1b98327-0240-4097-b759-cc5bd89ee66e.7f76a634-3f78-48bd-b338-146a5dc86c44",
@@ -8688,6 +8794,27 @@
       ],
       "genres": [
         "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9MVJTC8JZ348",
+      "title": "The Precinct",
+      "cover": "//store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MVJTC8JZ348",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Simulation",
+        "Racing & flying",
+        "Other"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -9182,7 +9309,7 @@
         "Racing & flying",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -10123,7 +10250,7 @@
     {
       "id": "C1ZT6N30L1WH",
       "title": "World of Warships: Legends",
-      "cover": "//store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
+      "cover": "//store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C1ZT6N30L1WH",
       "tiers": [],
       "platforms": [
@@ -11031,7 +11158,7 @@
     {
       "id": "C1C4DZJPBC2V",
       "title": "Overwatch®",
-      "cover": "//store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
+      "cover": "//store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C1C4DZJPBC2V",
       "tiers": [],
       "platforms": [
@@ -13203,7 +13330,7 @@
     {
       "id": "9P36DQX6W9CS",
       "title": "Overwatch® PC",
-      "cover": "//store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
+      "cover": "//store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P36DQX6W9CS",
       "tiers": [],
       "platforms": [
@@ -14051,6 +14178,30 @@
       "status": "active"
     },
     {
+      "id": "9P3K1NZWSGFS",
+      "title": "There are No Ghosts at the Grand (Game Preview)",
+      "cover": "//store-images.s-microsoft.com/image/apps.18347.14537078577457345.0fcf6a73-a662-4389-b78d-b9ae8f713f76.3b3d7be1-0ca7-43c9-a618-a13a10502071",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P3K1NZWSGFS",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Simulation",
+        "Music",
+        "Action & adventure",
+        "Family & kids",
+        "Puzzle & trivia",
+        "Other",
+        "Tools"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9PKJ0532DTCW",
       "title": "Tom Clancy's Ghost Recon® Breakpoint",
       "cover": "//store-images.s-microsoft.com/image/apps.56444.13854112670148905.26c6c61d-a4a5-45bb-b0b1-c5edd982ab6a.9df0553a-2710-44cd-a16d-99c66f4dc21f",
@@ -14577,6 +14728,25 @@
       "indie": false,
       "leavingSoon": false,
       "status": "active"
+    },
+    {
+      "id": "9NL8MF491NRZ",
+      "title": "FreeStyle Football 2",
+      "cover": "//store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NL8MF491NRZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Sports",
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
     },
     {
       "id": "9MX7DMHK13SC",
