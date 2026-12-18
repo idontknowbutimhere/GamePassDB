@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:48:08.591Z",
+  "updatedAt": "2026-12-18T03:11:59.645Z",
   "source": "Microsoft Xbox Game Pass catalog APIs + official ID@Xbox collection",
   "market": "CA",
   "language": "en-ca",
@@ -20,25 +20,6 @@
       ],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9NGLST31DG26",
-      "title": "A Game About Digging A Hole™",
-      "cover": "//store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NGLST31DG26",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Simulation",
-        "Family & kids"
-      ],
-      "indie": true,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -705,7 +686,7 @@
         "Strategy",
         "Card & board"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -1578,7 +1559,7 @@
         "Fighting",
         "Multi-player Online Battle Arena"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": false,
       "status": "active"
     },
@@ -1614,25 +1595,6 @@
       ],
       "indie": false,
       "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9NKHKBQJSSC3",
-      "title": "Clone Drone in the Danger Zone",
-      "cover": "//store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKHKBQJSSC3",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Shooter"
-      ],
-      "indie": false,
-      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -2336,6 +2298,25 @@
       "status": "active"
     },
     {
+      "id": "9MWQ4NQ5WX37",
+      "title": "Doki Doki Literature Club Plus!",
+      "cover": "//store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MWQ4NQ5WX37",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Other",
+        "Word"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9P8XKV2D5DZ5",
       "title": "Dome Keeper",
       "cover": "//store-images.s-microsoft.com/image/apps.45044.14079008461384212.b22d67d3-497d-402a-afdb-593cf2c91f54.fc1d1213-7c39-4e9b-bc6d-9e8e29606591",
@@ -2435,6 +2416,36 @@
         "PC",
         "Xbox",
         "Cloud"
+      ],
+      "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9P66MC9GR6F0",
+      "title": "DOOM Eternal: The Ancient Gods - Part One",
+      "cover": "//store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P66MC9GR6F0",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9NJL0P4CT2NZ",
+      "title": "DOOM Eternal: The Ancient Gods - Part Two",
+      "cover": "//store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NJL0P4CT2NZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
       ],
       "genres": [],
       "indie": false,
@@ -2855,7 +2866,7 @@
     {
       "id": "9NHKL695M9F2",
       "title": "Enlisted",
-      "cover": "//store-images.s-microsoft.com/image/apps.61345.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.29102d0c-f57a-415d-ab4d-98abb74ad700",
+      "cover": "//store-images.s-microsoft.com/image/apps.18393.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.ae04340c-0442-43e4-a0d3-3dd561e0203a",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NHKL695M9F2",
       "tiers": [],
       "platforms": [
@@ -3510,28 +3521,6 @@
       "status": "active"
     },
     {
-      "id": "9NVC9KWJVLT0",
-      "title": "For The King II",
-      "cover": "//store-images.s-microsoft.com/image/apps.12766.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.6302e8ec-135f-48a5-aafc-d560fdf76e40",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NVC9KWJVLT0",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Role playing",
-        "Action & adventure",
-        "Card & board",
-        "Strategy",
-        "Family & kids"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9NFB47H2SDRX",
       "title": "Forever Ago",
       "cover": "//store-images.s-microsoft.com/image/apps.32369.13602461240998233.6f87298c-1315-45ca-95cb-f70de3689fc6.f3660ec0-09b3-43fa-ae60-bb898e75b5ee",
@@ -3552,7 +3541,7 @@
     {
       "id": "BT5P2X999VH2",
       "title": "Fortnite",
-      "cover": "//store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
+      "cover": "//store-images.s-microsoft.com/image/apps.64230.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.492e58e0-d00f-4db8-9172-edd7823b5742",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BT5P2X999VH2",
       "tiers": [],
       "platforms": [
@@ -3638,7 +3627,7 @@
     {
       "id": "9N40V65R2R3R",
       "title": "FreeStyle Football 2 - Standard Edition",
-      "cover": "//store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+      "cover": "//store-images.s-microsoft.com/image/apps.28623.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.9108a349-89bd-44c0-966b-ea945a53f586",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N40V65R2R3R",
       "tiers": [],
       "platforms": [
@@ -4584,7 +4573,7 @@
     {
       "id": "BSMZH25V6V46",
       "title": "Human Fall Flat",
-      "cover": "//store-images.s-microsoft.com/image/apps.2822.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.1998db0c-f1a8-4bf7-852a-3b7f9af9c076",
+      "cover": "//store-images.s-microsoft.com/image/apps.23779.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.c169b125-5226-4258-b048-aa35f27e4f37",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BSMZH25V6V46",
       "tiers": [],
       "platforms": [
@@ -5195,24 +5184,6 @@
       "status": "active"
     },
     {
-      "id": "9N3F1LW9HC6C",
-      "title": "Lost Records: Bloom & Rage",
-      "cover": "//store-images.s-microsoft.com/image/apps.58711.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.bbd6062f-adc1-4376-9789-e41b4d4c2706",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N3F1LW9HC6C",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Action & adventure"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9PLBH9J0XGR8",
       "title": "Luna Abyss",
       "cover": "//store-images.s-microsoft.com/image/apps.179.14316223285043893.d7cf4143-4c42-4a15-aa79-8500ca19ac53.0248caaa-2e86-4e57-ba0a-006efa0da885",
@@ -5657,25 +5628,6 @@
         "Action & adventure",
         "Classics",
         "Family & kids"
-      ],
-      "indie": false,
-      "leavingSoon": false,
-      "status": "active"
-    },
-    {
-      "id": "9MZNS9NZ97PF",
-      "title": "Monster Sanctuary",
-      "cover": "//store-images.s-microsoft.com/image/apps.65158.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.87603f47-f669-4450-a112-f56e16f4f454",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MZNS9NZ97PF",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Role playing",
-        "Strategy"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -6307,7 +6259,7 @@
     {
       "id": "9NKV34XDW014",
       "title": "Palworld",
-      "cover": "//store-images.s-microsoft.com/image/apps.49778.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.9102215b-349a-4f6d-b9a3-2c14908481f1",
+      "cover": "//store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKV34XDW014",
       "tiers": [],
       "platforms": [
@@ -7317,7 +7269,7 @@
         "Action & adventure",
         "Simulation"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": false,
       "status": "active"
     },
@@ -8161,25 +8113,6 @@
       "status": "active"
     },
     {
-      "id": "9NBLHDB0WLHZ",
-      "title": "Symphonia 𝄞",
-      "cover": "//store-images.s-microsoft.com/image/apps.1651.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.d9b56173-9197-4b3b-8202-8d7da7528278",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NBLHDB0WLHZ",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Platformer",
-        "Action & adventure"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9NNNMBXFFG4W",
       "title": "Tales of Kenzera™: ZAU",
       "cover": "//store-images.s-microsoft.com/image/apps.49238.13739435340883540.5769dd81-ea40-4ffd-9253-32bb306955bf.27334fd9-ff86-41f0-8b5c-e238c02bc752",
@@ -8765,7 +8698,7 @@
     {
       "id": "9NR13RF1V2WV",
       "title": "The Outlast Trials",
-      "cover": "//store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "cover": "//store-images.s-microsoft.com/image/apps.24567.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.ca5d4fb6-39a6-4bc2-ac8a-1bf5404cda29",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NR13RF1V2WV",
       "tiers": [],
       "platforms": [
@@ -9058,7 +8991,7 @@
       "genres": [
         "Strategy"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9309,7 +9242,7 @@
         "Racing & flying",
         "Simulation"
       ],
-      "indie": false,
+      "indie": true,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9744,7 +9677,7 @@
     {
       "id": "BX1DTCBD1HXJ",
       "title": "War Thunder",
-      "cover": "//store-images.s-microsoft.com/image/apps.31569.63381296256995371.63fd92c7-ca2f-4730-a89d-ce2b9c6e5a2b.74335df6-275b-4eab-9f85-3553275f2c77",
+      "cover": "//store-images.s-microsoft.com/image/apps.30649.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.4a3c1316-a5a3-4604-b6ff-8213da06ca42",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BX1DTCBD1HXJ",
       "tiers": [],
       "platforms": [
@@ -11209,6 +11142,23 @@
       "status": "active"
     },
     {
+      "id": "BZMZ7NTDW331",
+      "title": "Prey®: Mooncrash (Add-On)",
+      "cover": "//store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BZMZ7NTDW331",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "BXZ0JDCPRV6C",
       "title": "Rabbids Invasion : The Interactive TV Show",
       "cover": "//store-images.s-microsoft.com/image/apps.31079.63897965662954936.b31dc3ff-ad07-4e00-ab2b-7ee72e0a5c99.da4ceb13-4949-401e-809a-f719e3d2d839",
@@ -11259,7 +11209,7 @@
     {
       "id": "C125W9BG2K0V",
       "title": "Rocket League®",
-      "cover": "//store-images.s-microsoft.com/image/apps.6066.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.7bb9a856-df77-4e8b-a605-7863390a7aa0",
+      "cover": "//store-images.s-microsoft.com/image/apps.57917.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b7e566c6-e6c9-473e-bb7b-4f00cbbd00bc",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C125W9BG2K0V",
       "tiers": [],
       "platforms": [
@@ -11344,6 +11294,58 @@
       "status": "active"
     },
     {
+      "id": "9N77PDNB7CWZ",
+      "title": "Starfield: Shattered Space",
+      "cover": "//store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N77PDNB7CWZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Role playing"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "C1C88LBLFLPM",
+      "title": "The Evil Within Season Pass",
+      "cover": "//store-images.s-microsoft.com/image/apps.44240.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.a6f7194b-2e6e-43b4-b8bc-4340faaa93e8",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/C1C88LBLFLPM",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "BSP93M3CQ01C",
+      "title": "The Scorchers",
+      "cover": "//store-images.s-microsoft.com/image/apps.47797.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.f9de0452-9b3f-4df6-838a-d663fbb976bc",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BSP93M3CQ01C",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "C0X2HNVH08FB",
       "title": "Titanfall™ 2",
       "cover": "//store-images.s-microsoft.com/image/apps.25984.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.8f235e4d-8c5a-46f3-b9ee-5c817f3f7a56",
@@ -11417,6 +11419,24 @@
       "status": "active"
     },
     {
+      "id": "BXPMMFDPQF0G",
+      "title": "Wasteland Sewer Missions",
+      "cover": "//store-images.s-microsoft.com/image/apps.47797.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.5fb5948e-59e5-401e-a817-8913f9bf9b71",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BXPMMFDPQF0G",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "BR76VBTV0NK0",
       "title": "Wheel Of Fortune®",
       "cover": "//store-images.s-microsoft.com/image/apps.562.69531017644861225.f5378216-5a30-4d78-9932-31f8bdef5921.115d1333-3239-445a-a8e6-067847a76ffb",
@@ -11428,6 +11448,24 @@
       ],
       "genres": [
         "Family & kids"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "BRTZ2V76K66M",
+      "title": "Wolfenstein® II: The Freedom Chronicles Season Pass",
+      "cover": "//store-images.s-microsoft.com/image/apps.26785.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.b368f569-62cd-420e-a905-e94a38a9d77e",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/BRTZ2V76K66M",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -12407,6 +12445,36 @@
       "status": "active"
     },
     {
+      "id": "9PLHDCMXH1TL",
+      "title": "DOOM Eternal: The Ancient Gods - Part One (PC)",
+      "cover": "//store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9PLHDCMXH1TL",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9N9LXX68LKWF",
+      "title": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "cover": "//store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N9LXX68LKWF",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9NT0WK0QG9P2",
       "title": "Dumpster Gang",
       "cover": "//store-images.s-microsoft.com/image/apps.5621.14357479651072427.5ecc0a29-e6a6-459e-aa9a-0e850ffdaeee.0f7b54fb-8626-4ed3-8e7c-2dd9b1e8975e",
@@ -13241,25 +13309,6 @@
       "status": "active"
     },
     {
-      "id": "9PBWWQGXVMKC",
-      "title": "Monster Sanctuary (Windows Version)",
-      "cover": "//store-images.s-microsoft.com/image/apps.65158.14110383629447010.17706117-8769-46af-985e-db557adb3449.75b88921-5c48-4760-8f95-23699fcca15c",
-      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9PBWWQGXVMKC",
-      "tiers": [],
-      "platforms": [
-        "PC",
-        "Xbox",
-        "Cloud"
-      ],
-      "genres": [
-        "Role playing",
-        "Strategy"
-      ],
-      "indie": false,
-      "leavingSoon": true,
-      "status": "active"
-    },
-    {
       "id": "9NVH8SJNX20S",
       "title": "NEW MONOPOLY®",
       "cover": "//store-images.s-microsoft.com/image/apps.64235.14413018653132681.2d76bec8-c25a-469e-9cf1-eaaa965332ec.caaf0b02-181d-4f13-b640-5e572719e02c",
@@ -13409,6 +13458,23 @@
       "genres": [
         "Action & adventure",
         "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
+      "id": "9MSVGC96BBHP",
+      "title": "Prey®: Mooncrash (Add-On)",
+      "cover": "//store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MSVGC96BBHP",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Action & adventure"
       ],
       "indie": false,
       "leavingSoon": false,
@@ -14602,6 +14668,23 @@
       "status": "active"
     },
     {
+      "id": "9NQT9MRSFSZ5",
+      "title": "Wolfenstein II: The Freedom Chronicles Season Pass",
+      "cover": "//store-images.s-microsoft.com/image/apps.26785.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.bf759e32-9021-421c-b88c-e0fdbc6fd3d9",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NQT9MRSFSZ5",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "active"
+    },
+    {
       "id": "9P75CBJ9WT9W",
       "title": "Wolfenstein: The New Order (PC)",
       "cover": "//store-images.s-microsoft.com/image/apps.60509.70764866595776237.49bcb933-4bfd-4b64-a764-f2ef10fde8d5.b9b34a2c-bf98-43f6-8b2f-3e532f37edda",
@@ -14728,6 +14811,141 @@
       "indie": false,
       "leavingSoon": false,
       "status": "active"
+    },
+    {
+      "id": "9NGLST31DG26",
+      "title": "A Game About Digging A Hole™",
+      "cover": "//store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NGLST31DG26",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Simulation",
+        "Family & kids"
+      ],
+      "indie": true,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NKHKBQJSSC3",
+      "title": "Clone Drone in the Danger Zone",
+      "cover": "//store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NKHKBQJSSC3",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NVC9KWJVLT0",
+      "title": "For The King II",
+      "cover": "//store-images.s-microsoft.com/image/apps.12766.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.6302e8ec-135f-48a5-aafc-d560fdf76e40",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NVC9KWJVLT0",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Role playing",
+        "Action & adventure",
+        "Card & board",
+        "Strategy",
+        "Family & kids"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9N3F1LW9HC6C",
+      "title": "Lost Records: Bloom & Rage",
+      "cover": "//store-images.s-microsoft.com/image/apps.58711.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.bbd6062f-adc1-4376-9789-e41b4d4c2706",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N3F1LW9HC6C",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9MZNS9NZ97PF",
+      "title": "Monster Sanctuary",
+      "cover": "//store-images.s-microsoft.com/image/apps.65158.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.87603f47-f669-4450-a112-f56e16f4f454",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9MZNS9NZ97PF",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Role playing",
+        "Strategy"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9NBLHDB0WLHZ",
+      "title": "Symphonia 𝄞",
+      "cover": "//store-images.s-microsoft.com/image/apps.1651.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.d9b56173-9197-4b3b-8202-8d7da7528278",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NBLHDB0WLHZ",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Platformer",
+        "Action & adventure"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
+    },
+    {
+      "id": "9PBWWQGXVMKC",
+      "title": "Monster Sanctuary (Windows Version)",
+      "cover": "//store-images.s-microsoft.com/image/apps.65158.14110383629447010.17706117-8769-46af-985e-db557adb3449.75b88921-5c48-4760-8f95-23699fcca15c",
+      "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9PBWWQGXVMKC",
+      "tiers": [],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Cloud"
+      ],
+      "genres": [
+        "Role playing",
+        "Strategy"
+      ],
+      "indie": false,
+      "leavingSoon": false,
+      "status": "removed"
     },
     {
       "id": "9NL8MF491NRZ",
