@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:11:59.645Z",
+  "updatedAt": "2026-12-25T03:52:24.010Z",
   "source": "Microsoft Xbox Game Pass catalog APIs + official ID@Xbox collection",
   "market": "CA",
   "language": "en-ca",
@@ -197,7 +197,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -337,7 +337,7 @@
       ],
       "genres": [],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -623,7 +623,7 @@
     {
       "id": "9NBLGGH43KZB",
       "title": "ASTRONEER",
-      "cover": "//store-images.s-microsoft.com/image/apps.17703.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.f555e1de-d116-4ab1-bed1-408a78622ba6",
+      "cover": "//store-images.s-microsoft.com/image/apps.26418.13510798887933723.df9403cc-2025-46e1-bd0e-b7ffb3472b71.dfd60508-8495-49f1-af22-e5f39acefd72",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9NBLGGH43KZB",
       "tiers": [],
       "platforms": [
@@ -1262,7 +1262,7 @@
         "Platformer"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -1300,7 +1300,7 @@
         "Fighting",
         "Role playing"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -1337,7 +1337,7 @@
       "genres": [
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -1559,7 +1559,7 @@
         "Fighting",
         "Multi-player Online Battle Arena"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -2108,7 +2108,7 @@
         "Action & adventure",
         "Sports"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -2954,7 +2954,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -3322,7 +3322,7 @@
         "Role playing"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -3693,7 +3693,7 @@
         "Fighting",
         "Family & kids"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -3961,7 +3961,7 @@
         "Action & adventure",
         "Family & kids"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -4302,7 +4302,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -4510,7 +4510,7 @@
         "Action & adventure",
         "Platformer"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -4567,7 +4567,7 @@
         "Simulation"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -4586,7 +4586,7 @@
         "Platformer",
         "Puzzle & trivia"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -5068,7 +5068,7 @@
         "Classics"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -5140,7 +5140,7 @@
         "Family & kids",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -6027,7 +6027,7 @@
         "Multi-player Online Battle Arena"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -6118,7 +6118,7 @@
         "Role playing",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -6271,7 +6271,7 @@
         "Action & adventure",
         "Role playing"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -6621,7 +6621,7 @@
       "genres": [
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -6914,7 +6914,7 @@
         "Action & adventure",
         "Multi-player Online Battle Arena"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -7235,7 +7235,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -7269,7 +7269,7 @@
         "Action & adventure",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -7826,7 +7826,7 @@
         "Simulation",
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9188,7 +9188,7 @@
         "Fighting",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9242,7 +9242,7 @@
         "Racing & flying",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9315,7 +9315,7 @@
         "Role playing"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -9598,7 +9598,7 @@
         "Role playing"
       ],
       "indie": false,
-      "leavingSoon": false,
+      "leavingSoon": true,
       "status": "active"
     },
     {
@@ -9689,7 +9689,7 @@
         "Shooter",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -9767,7 +9767,7 @@
       "genres": [
         "Action & adventure"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -10048,7 +10048,7 @@
         "Role playing",
         "Simulation"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -10164,7 +10164,7 @@
     {
       "id": "9N11JM7F5CXK",
       "title": "World of Tanks: HEAT",
-      "cover": "//store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
+      "cover": "//store-images.s-microsoft.com/image/apps.9619.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.2c99d1e6-e398-4158-827c-4526713eb3bb",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9N11JM7F5CXK",
       "tiers": [],
       "platforms": [
@@ -10238,7 +10238,7 @@
     {
       "id": "9P41GS5W1C6L",
       "title": "Wuthering Waves",
-      "cover": "//store-images.s-microsoft.com/image/apps.892.14597666972638877.997ecdaf-86da-490b-9c6a-bb00a16ac10c.22e253a7-e520-4052-80f1-986412b0a6c1",
+      "cover": "//store-images.s-microsoft.com/image/apps.41104.14597666972638877.4c000169-8e88-4797-9f1a-a7bf86e2658a.d3f25411-325c-41f7-a4cc-22d8483d07cb",
       "sourceUrl": "https://www.xbox.com/en-CA/games/store/-/9P41GS5W1C6L",
       "tiers": [],
       "platforms": [
@@ -11220,7 +11220,7 @@
       "genres": [
         "Sports"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
@@ -13927,7 +13927,7 @@
         "Simulation",
         "Strategy"
       ],
-      "indie": true,
+      "indie": false,
       "leavingSoon": false,
       "status": "active"
     },
